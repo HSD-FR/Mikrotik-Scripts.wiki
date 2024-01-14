@@ -1,3 +1,3 @@
 Go to your CloudFlare account
 
-![](https://github.com/HSD-FR/website/blob/24a03c90bc67f0419550e595a93caa88a8866967/mikrotik_scripts/images/cloudflare-get-zoneid.jpg)
+![cloudflare-get-zoneid](https://github.com/HSD-FR/Mikrotik-Scripts/assets/13304222/143004d9-aa30-4c55-a70e-00d5bab92aea)
