@@ -6,4 +6,4 @@ Clic on Use Template on Edit Zone DNS
 
 Modify Zone Ressources with All Zones
 
-![](https://github.com/HSD-FR/website/blob/8587c420849b0c4a88dcffae34a19e090b387e41/mikrotik_scripts/images/token1.png)
+<img width="605" alt="token1" src="https://github.com/HSD-FR/Mikrotik-Scripts/assets/13304222/91de7d1b-87d6-4eef-b463-413b85163382">
